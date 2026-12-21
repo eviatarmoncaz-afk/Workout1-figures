@@ -7,11 +7,11 @@ muscle activity. The images are static, not animated exercise clips.
 
 ## CDN
 
-The widget expects the images at the repository root, using the immutable `v1`
+The widget expects the images at the repository root, using the immutable `v2`
 release tag:
 
 ```
-https://cdn.jsdelivr.net/gh/eviatarmoncaz-afk/workout1-figures@v1/<exercise-id>.png
+https://cdn.jsdelivr.net/gh/eviatarmoncaz-afk/workout1-figures@v2/<exercise-id>.png
 ```
 
 Exercise IDs: `run`, `leg-press`, `leg-curl`, `hip-abduction`, `incline-press`,
@@ -20,7 +20,7 @@ Exercise IDs: `run`, `leg-press`, `leg-curl`, `hip-abduction`, `incline-press`,
 Preserve transparency and aspect ratio when fitting an image to a widget. The
 host must support remote images; a successful CDN request does not prove native
 WidgetKit caching or rendering. Use a new version tag for future image changes
-instead of replacing `v1`.
+instead of replacing an existing tag. `v1` holds the first render; `v2` matches the corrected motion.
 
 ## Attribution
 
