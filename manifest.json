@@ -1,17 +1,18 @@
 {
   "htmlSource": "demo/index.html",
-  "htmlSHA256": "c47a7dc23f54720c244c5969efcc04f3b0386016efd09a0acc4fcfe90d4ad355",
+  "htmlSHA256": "bd22afdd33b0254438612cd1370f8ebc003b088ba151c8320ea561dc8a83b09c",
   "modelSource": "demo/gym.json",
-  "modelSHA256": "c449a22e25fbfdb25f40e400849759a71daa1a6eeb24c2a6fec6492feaab8d1e",
+  "modelSHA256": "4ca39d2894181c5135d269062dedb94c2b8bc3ceaab8af3e3aed8747d8311bde",
   "generatedWith": "Three.js r160, Chromium SwiftShader, Playwright",
-  "purpose": "Static transparent assets for a separate, host-specific widget integration. No widget source was changed.",
+  "purpose": "Workout 1 stills. Each strength exercise has a start pose for rest and a matching hold pose for active sets.",
   "pixelChecks": {
-    "passed": 12,
-    "total": 12
+    "passed": 23,
+    "total": 23
   },
   "files": [
     {
       "id": "run",
+      "pose": "stride",
       "time": 0.18,
       "duration": 0.699999988079071,
       "size": 768,
@@ -40,8 +41,8 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 73476,
-        "primaryPixels": 15445,
+        "contentPixels": 73477,
+        "primaryPixels": 15460,
         "contentBounds": [
           240,
           34,
@@ -51,11 +52,12 @@
         "pass": true
       },
       "file": "run.png",
-      "bytes": 206532,
-      "sha256": "46eca77addd44021e6568649e0a62eb79b6f2f29137560b6a8942498b5e17c58"
+      "bytes": 203077,
+      "sha256": "8e2e633881bdb2e5fc89f98ef77cfd36758b60bec9b9690ef09be2582602d904"
     },
     {
       "id": "leg-press",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -70,9 +72,9 @@
       ],
       "projection": "orthographic",
       "cameraDirection": [
-        0.4783332127617536,
-        0.12175754506662818,
-        0.8696967504759155
+        0.8783426904166521,
+        0.1668851111791639,
+        0.44795477211249257
       ],
       "equipment": false,
       "htmlPins": false,
@@ -82,22 +84,66 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 116367,
-        "primaryPixels": 10288,
+        "contentPixels": 135835,
+        "primaryPixels": 13673,
         "contentBounds": [
-          150,
           34,
-          618,
-          734
+          90,
+          734,
+          678
         ],
         "pass": true
       },
       "file": "leg-press.png",
-      "bytes": 290713,
-      "sha256": "8b514c0bc7b861eeade4733b69bfcb96de9048964c679cfe4e4872f06fafd6a5"
+      "bytes": 336984,
+      "sha256": "179faa1c939a469b908fbdc37f6eee3f6ce5395e155853ed86f41c4a8cc6cb7f"
+    },
+    {
+      "id": "leg-press",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "ארבע־ראשי",
+        "ישבן"
+      ],
+      "secondary": [
+        "מקרבי הירך",
+        "שוקיים"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.8783426904166521,
+        0.1668851111791639,
+        0.44795477211249257
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 131693,
+        "primaryPixels": 10508,
+        "contentBounds": [
+          141,
+          90,
+          734,
+          678
+        ],
+        "pass": true
+      },
+      "file": "start/leg-press.png",
+      "bytes": 336776,
+      "sha256": "f7e7f9d978809fa68a3e52287baec7e3eb88430e5904838107a260bb6e1a1b65"
     },
     {
       "id": "leg-curl",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -122,22 +168,64 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 107960,
-        "primaryPixels": 3303,
+        "contentPixels": 111515,
+        "primaryPixels": 2544,
         "contentBounds": [
-          165,
+          174,
           34,
-          603,
+          623,
           734
         ],
         "pass": true
       },
       "file": "leg-curl.png",
-      "bytes": 262688,
-      "sha256": "ea6cce547bddfcdd844a649ae823a4bfe1d484b92c9784c020a6eb62e91e4f6a"
+      "bytes": 262391,
+      "sha256": "2733504ff8c02228ed560c9d7613f13547941c40fa7bc78c5c3bce3523e9d53a"
+    },
+    {
+      "id": "leg-curl",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "posterior-three-quarter",
+      "primary": [
+        "ירך אחורית"
+      ],
+      "secondary": [
+        "שוקיים"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.5957261030921532,
+        -0.11914522061843064,
+        -0.7943014707895376
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 109393,
+        "primaryPixels": 2807,
+        "contentBounds": [
+          145,
+          34,
+          623,
+          631
+        ],
+        "pass": true
+      },
+      "file": "start/leg-curl.png",
+      "bytes": 268548,
+      "sha256": "7161a4ef1e6324724e0df44ccdba646bf1b03d9a1bbcac60bc7e29adffaaff90"
     },
     {
       "id": "hip-abduction",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -162,8 +250,8 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 121937,
-        "primaryPixels": 3972,
+        "contentPixels": 121962,
+        "primaryPixels": 3979,
         "contentBounds": [
           153,
           34,
@@ -173,11 +261,53 @@
         "pass": true
       },
       "file": "hip-abduction.png",
-      "bytes": 274042,
-      "sha256": "0945f624eaa29279f7ee36db4edb4a229d4f29397820d52b953f320728a81f8e"
+      "bytes": 270316,
+      "sha256": "a7438b376fbc5dea785893a5c4aef822a861032dfac98deb1561e30f7443851b"
+    },
+    {
+      "id": "hip-abduction",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "posterior-three-quarter",
+      "primary": [
+        "ישבן צידי"
+      ],
+      "secondary": [
+        "קדמת הירך הצידית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        -0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 112603,
+        "primaryPixels": 3225,
+        "contentBounds": [
+          154,
+          34,
+          615,
+          725
+        ],
+        "pass": true
+      },
+      "file": "start/hip-abduction.png",
+      "bytes": 252358,
+      "sha256": "3528c11c9a584931180cd5ee127ab8208bfe509ac129de6406eded511fbfd0c6"
     },
     {
       "id": "incline-press",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -203,22 +333,65 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 97460,
-        "primaryPixels": 4522,
+        "contentPixels": 97789,
+        "primaryPixels": 4582,
         "contentBounds": [
-          200,
+          152,
           34,
-          568,
+          540,
           734
         ],
         "pass": true
       },
       "file": "incline-press.png",
-      "bytes": 245367,
-      "sha256": "d184669be1e116558160a6a735d62ffadda0bd1cfc3e59086908855ebc6eece0"
+      "bytes": 241899,
+      "sha256": "7ebe5bd0002481b609ef9a5c7020c17e667051005e688e94060e888641a9a755"
+    },
+    {
+      "id": "incline-press",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "חזה עליון"
+      ],
+      "secondary": [
+        "כתף קדמית",
+        "יד אחורית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 104195,
+        "primaryPixels": 5815,
+        "contentBounds": [
+          184,
+          34,
+          616,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/incline-press.png",
+      "bytes": 260716,
+      "sha256": "51d26931f558a4e1cd11f1ac17f0f2d5f15105dc109c16a1b35b478eca55312d"
     },
     {
       "id": "pulldown",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -244,22 +417,65 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 122660,
-        "primaryPixels": 10145,
+        "contentPixels": 85409,
+        "primaryPixels": 6783,
         "contentBounds": [
-          115,
-          34,
-          653,
+          190,
+          146,
+          596,
           734
         ],
         "pass": true
       },
       "file": "pulldown.png",
-      "bytes": 307053,
-      "sha256": "c105acf32a6d392081a443a4b68af00f37af19e9389296e5551980ba3ff6a975"
+      "bytes": 232289,
+      "sha256": "e32feb0506b2f7fc551a9af2a9fc8f6e14e56814439e5263ee1005d68e236c87"
+    },
+    {
+      "id": "pulldown",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "posterior-three-quarter",
+      "primary": [
+        "גב רחב"
+      ],
+      "secondary": [
+        "יד קדמית",
+        "מקרבי השכמות"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        -0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 87169,
+        "primaryPixels": 6955,
+        "contentBounds": [
+          172,
+          34,
+          554,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/pulldown.png",
+      "bytes": 240132,
+      "sha256": "32d5c3fa601b6a25188b1e16426ff2f810d36b6da90dbb53d7ebfe55fbf02ca4"
     },
     {
       "id": "chest-fly",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -284,22 +500,64 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 95985,
-        "primaryPixels": 8998,
+        "contentPixels": 93421,
+        "primaryPixels": 5866,
         "contentBounds": [
-          218,
-          34,
-          550,
-          734
+          221,
+          40,
+          548,
+          728
         ],
         "pass": true
       },
       "file": "chest-fly.png",
-      "bytes": 245241,
-      "sha256": "66fc75b369fa9aa5d2db034137feec2541a25f69d986335d6ff9c2533a5b0c20"
+      "bytes": 237546,
+      "sha256": "1349ee26bc36f23b2048caddd10081be8bb099ff51daeccb3e75d6fc7e7016af"
+    },
+    {
+      "id": "chest-fly",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "חזה"
+      ],
+      "secondary": [
+        "כתף קדמית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 108345,
+        "primaryPixels": 11296,
+        "contentBounds": [
+          34,
+          40,
+          734,
+          728
+        ],
+        "pass": true
+      },
+      "file": "start/chest-fly.png",
+      "bytes": 279779,
+      "sha256": "701e3bd3c783b1d07ffdd81f7e4ac1c82e996c5d43f0384fa8327a1a80dda05b"
     },
     {
       "id": "low-row",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -326,8 +584,8 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 137950,
-        "primaryPixels": 23932,
+        "contentPixels": 137952,
+        "primaryPixels": 23957,
         "contentBounds": [
           120,
           34,
@@ -337,12 +595,56 @@
         "pass": true
       },
       "file": "low-row.png",
-      "bytes": 346092,
-      "sha256": "5afe681a92d6c02c7175af755aad779de6899aaf6bbbbf34cfc8120049d43b3a"
+      "bytes": 342507,
+      "sha256": "5e7846eabf134f509bd7f160dcd993676de64e55d02a293754a85c366630eae5"
+    },
+    {
+      "id": "low-row",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "posterior-three-quarter",
+      "primary": [
+        "גב רחב",
+        "מקרבי השכמות"
+      ],
+      "secondary": [
+        "יד קדמית",
+        "כתף אחורית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        -0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 125187,
+        "primaryPixels": 24861,
+        "contentBounds": [
+          120,
+          36,
+          586,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/low-row.png",
+      "bytes": 312060,
+      "sha256": "ab0074fa43c5924f279d055f80bab77030e6eae5b69a0b58eb873bd6e64361bf"
     },
     {
       "id": "shoulder-press",
-      "time": 0.35,
+      "pose": "hold",
+      "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
       "view": "anterior-three-quarter",
@@ -367,22 +669,65 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 96504,
-        "primaryPixels": 1726,
+        "contentPixels": 74922,
+        "primaryPixels": 628,
         "contentBounds": [
-          143,
+          210,
           34,
-          625,
+          484,
           734
         ],
         "pass": true
       },
       "file": "shoulder-press.png",
-      "bytes": 251021,
-      "sha256": "8346b999296f1e61f786e5a43bfa590b8259590a001c8c675edb9330bfe08ccd"
+      "bytes": 199137,
+      "sha256": "1f957f6d71ebe6f89d1c857845f6cdcd1df3a9968e6f826b1272f64036362b74"
+    },
+    {
+      "id": "shoulder-press",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "כתף קדמית",
+        "כתף צידית"
+      ],
+      "secondary": [
+        "יד אחורית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 75645,
+        "primaryPixels": 1822,
+        "contentBounds": [
+          191,
+          126,
+          577,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/shoulder-press.png",
+      "bytes": 203490,
+      "sha256": "57bf66ef5c240021fbbf65b339f57630ca46aa2a5d76ba09b52ca59be230347e"
     },
     {
       "id": "triceps",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -393,9 +738,9 @@
       "secondary": [],
       "projection": "orthographic",
       "cameraDirection": [
-        0.4783332127617536,
-        0.12175754506662818,
-        -0.8696967504759155
+        0.8753762190648171,
+        0.04376881095324086,
+        -0.4814569204856495
       ],
       "equipment": false,
       "htmlPins": false,
@@ -405,22 +750,62 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 81647,
-        "primaryPixels": 5094,
+        "contentPixels": 69765,
+        "primaryPixels": 2353,
         "contentBounds": [
-          263,
+          334,
           34,
-          505,
+          511,
           734
         ],
         "pass": true
       },
       "file": "triceps.png",
-      "bytes": 202955,
-      "sha256": "7f8af248581182a89cc4b469ca07b371c45547a9716e2c092fc9499d36eef317"
+      "bytes": 181073,
+      "sha256": "8e56a189f7d86d0d6b0be8757f0f5cdb62dce8a7b7f8cabe88e5715ad875ddb2"
+    },
+    {
+      "id": "triceps",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "posterior-three-quarter",
+      "primary": [
+        "יד אחורית"
+      ],
+      "secondary": [],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.8753762190648171,
+        0.04376881095324086,
+        -0.4814569204856495
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 69738,
+        "primaryPixels": 2375,
+        "contentBounds": [
+          257,
+          34,
+          511,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/triceps.png",
+      "bytes": 182268,
+      "sha256": "f459c9ea0bf485a23ec8fd389fb3c3a7de79c367d6034889c60a3f51fb52780b"
     },
     {
       "id": "biceps",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -445,22 +830,64 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 78040,
-        "primaryPixels": 2239,
+        "contentPixels": 78737,
+        "primaryPixels": 2863,
         "contentBounds": [
-          258,
+          260,
           34,
-          510,
+          508,
           734
         ],
         "pass": true
       },
       "file": "biceps.png",
-      "bytes": 195898,
-      "sha256": "4d59d919c9ec3dd4c9796aae61c14fbf21e77e186aa2c581a7782040203df009"
+      "bytes": 194611,
+      "sha256": "c3dda15065819b0a3f5089891c38b193e321255a5d58addc93baa10dd7aecbab"
+    },
+    {
+      "id": "biceps",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "יד קדמית"
+      ],
+      "secondary": [
+        "אמות"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.4783332127617536,
+        0.12175754506662818,
+        0.8696967504759155
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 83334,
+        "primaryPixels": 4246,
+        "contentBounds": [
+          283,
+          34,
+          508,
+          734
+        ],
+        "pass": true
+      },
+      "file": "start/biceps.png",
+      "bytes": 206329,
+      "sha256": "8cd1ef4955c77998b40addca848e2e0c28ee293ee9374a5058fd91dca4596a4e"
     },
     {
       "id": "crunch",
+      "pose": "hold",
       "time": 1.15,
       "duration": 3.3333332538604736,
       "size": 768,
@@ -485,19 +912,60 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 116804,
-        "primaryPixels": 4210,
+        "contentPixels": 113850,
+        "primaryPixels": 4092,
         "contentBounds": [
           34,
-          231,
-          734,
-          537
+          212,
+          725,
+          513
         ],
         "pass": true
       },
       "file": "crunch.png",
-      "bytes": 301612,
-      "sha256": "fa007c81d2cf465d727f316403ec5dcbcee9c57f7437b22d5c44e7a725d5d194"
+      "bytes": 290865,
+      "sha256": "be47035b1e756a1ce6379f7ca4164d07ba0d0381640eb7d5758648ebe9e97443"
+    },
+    {
+      "id": "crunch",
+      "pose": "start",
+      "time": 0,
+      "duration": 3.3333332538604736,
+      "size": 768,
+      "view": "anterior-three-quarter",
+      "primary": [
+        "בטן ישרה"
+      ],
+      "secondary": [
+        "בטן צידית"
+      ],
+      "projection": "orthographic",
+      "cameraDirection": [
+        0.7097734409876761,
+        0.532330080740757,
+        0.4613527366419895
+      ],
+      "equipment": false,
+      "htmlPins": false,
+      "background": "transparent",
+      "anatomy": "male MPFB",
+      "muscleRegions": "schematic",
+      "pixelChecks": {
+        "alphaMin": 0,
+        "alphaMax": 255,
+        "contentPixels": 104456,
+        "primaryPixels": 4236,
+        "contentBounds": [
+          34,
+          242,
+          734,
+          556
+        ],
+        "pass": true
+      },
+      "file": "start/crunch.png",
+      "bytes": 267294,
+      "sha256": "2c09a908877835ecf8ee738ad07da229b0b55315bd9377bfa88bb5fc37192d16"
     }
   ],
   "errors": []

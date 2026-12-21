@@ -1,18 +1,23 @@
 # Workout 1 figures
 
-Twelve transparent 768 × 768 PNG stills for the Workout 1 widget. The existing
-male MakeHuman/MPFB figure uses gold for primary muscle regions and cyan for
-assisting regions. These regions are schematic teaching annotations, not measured
-muscle activity. The images are static, not animated exercise clips.
+Twelve transparent 768 × 768 PNG stills with a matching start pose for each
+of the eleven strength exercises. The MakeHuman/MPFB figure uses gold for primary
+muscle regions and cyan for assisting regions. The colors are schematic.
+Both poses use the same camera and framing within an exercise.
 
 ## CDN
 
-The widget expects the images at the repository root, pinned to the commit that holds
-the current render (the `v1` tag holds the first render):
+Replace `<commit>` with the full SHA of the render commit and `<exercise-id>`
+with an ID from the list below. The root file is the active pose. The optional
+second path is for rest before the next set.
 
 ```
-https://cdn.jsdelivr.net/gh/eviatarmoncaz-afk/workout1-figures@5153fd7778f5b44c91d72a0e67495bdaca0afd15/<exercise-id>.png
+https://cdn.jsdelivr.net/gh/eviatarmoncaz-afk/workout1-figures@<commit>/<exercise-id>.png
+https://cdn.jsdelivr.net/gh/eviatarmoncaz-afk/workout1-figures@<commit>/start/<exercise-id>.png
 ```
+
+Running uses only `run.png`. These are static images for state updates.
+Keep the aspect ratio and transparency, and pin both paths to the same commit.
 
 Exercise IDs: `run`, `leg-press`, `leg-curl`, `hip-abduction`, `incline-press`,
 `pulldown`, `chest-fly`, `low-row`, `shoulder-press`, `triceps`, `biceps`, `crunch`.
