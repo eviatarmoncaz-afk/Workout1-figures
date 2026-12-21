@@ -1,8 +1,8 @@
 {
   "htmlSource": "demo/index.html",
-  "htmlSHA256": "bd22afdd33b0254438612cd1370f8ebc003b088ba151c8320ea561dc8a83b09c",
+  "htmlSHA256": "f7cea57649ec074a9687f1a883ee2e1446ae7b185b0e84ef4758627725aca0d0",
   "modelSource": "demo/gym.json",
-  "modelSHA256": "4ca39d2894181c5135d269062dedb94c2b8bc3ceaab8af3e3aed8747d8311bde",
+  "modelSHA256": "1da9a9cecff726dea4128ea370fa276abecb9373aefe775efd83af8a4d0e1a8a",
   "generatedWith": "Three.js r160, Chromium SwiftShader, Playwright",
   "purpose": "Workout 1 stills. Each strength exercise has a start pose for rest and a matching hold pose for active sets.",
   "pixelChecks": {
@@ -41,19 +41,19 @@
       "pixelChecks": {
         "alphaMin": 0,
         "alphaMax": 255,
-        "contentPixels": 73477,
-        "primaryPixels": 15460,
+        "contentPixels": 83622,
+        "primaryPixels": 19974,
         "contentBounds": [
-          240,
+          255,
           34,
-          528,
+          513,
           734
         ],
         "pass": true
       },
       "file": "run.png",
-      "bytes": 203077,
-      "sha256": "8e2e633881bdb2e5fc89f98ef77cfd36758b60bec9b9690ef09be2582602d904"
+      "bytes": 226771,
+      "sha256": "bcdbe8c2452b7c62e8617684775d153f4eaad126d08836211582014ea9b03d71"
     },
     {
       "id": "leg-press",
