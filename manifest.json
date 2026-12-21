@@ -1,0 +1,117 @@
+{
+  "version": "v1",
+  "format": "transparent PNG",
+  "character": "male MPFB",
+  "primary_color": "#ffb45e",
+  "assisting_color": "#72d9ff",
+  "files": [
+    {
+      "id": "run",
+      "file": "run.png",
+      "sha256": "696ef55175d90ae89bbc151ce539292d30ede543de63f2ef590a7bd35353ebc7",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 0.18
+    },
+    {
+      "id": "leg-press",
+      "file": "leg-press.png",
+      "sha256": "58f150172dc40fef619e2f1d80cf80208f47824fedd65db703e61ed88ee38d93",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "leg-curl",
+      "file": "leg-curl.png",
+      "sha256": "cddcdcb752537fb8aa3958d744df4ac9392f235cf166294642b6c63449d7a4fb",
+      "width": 768,
+      "height": 768,
+      "view": "posterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "hip-abduction",
+      "file": "hip-abduction.png",
+      "sha256": "c2eb23f94b04cf70c2d40b8ca9663db0936c853ecf0fb105208cec47e8f44b14",
+      "width": 768,
+      "height": 768,
+      "view": "posterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "incline-press",
+      "file": "incline-press.png",
+      "sha256": "d089a394a4adda85b4f566da62e163b32a12fe9fadb8f06ce5af6c3a8345694b",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "pulldown",
+      "file": "pulldown.png",
+      "sha256": "cdfa27869a97c4c73e5825154640d4d78d02ce45cc0e6cb20a938126d6e65941",
+      "width": 768,
+      "height": 768,
+      "view": "posterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "chest-fly",
+      "file": "chest-fly.png",
+      "sha256": "abe5e305c5f33ddbb6ca2c93683d470bdb55f2766a6a8b3dd0b93bf83f635f8c",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "low-row",
+      "file": "low-row.png",
+      "sha256": "8d8ecd6817265b4b6a6c507f1d71211deca7dfb39b1c4a6fe35344139c40be73",
+      "width": 768,
+      "height": 768,
+      "view": "posterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "shoulder-press",
+      "file": "shoulder-press.png",
+      "sha256": "39a75b538eebd0bfa65fbed0d9d77ec4d51518fb6277af3cd53baa281197c05c",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 0.35
+    },
+    {
+      "id": "triceps",
+      "file": "triceps.png",
+      "sha256": "f1e04eddad0b4adc6987a363a71481394efc7f55d34b7bc9f742881c8ecda040",
+      "width": 768,
+      "height": 768,
+      "view": "posterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "biceps",
+      "file": "biceps.png",
+      "sha256": "24dd72042dbecdf645a3bc479455b88dfb8aa9cbc87728f5922a6440a31390c2",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 1.15
+    },
+    {
+      "id": "crunch",
+      "file": "crunch.png",
+      "sha256": "1d74269d6dad078a4ed101fbb0025ae5181d907ba00d85df2a897558581302cd",
+      "width": 768,
+      "height": 768,
+      "view": "anterior-three-quarter",
+      "time_seconds": 1.15
+    }
+  ]
+}
